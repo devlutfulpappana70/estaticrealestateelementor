@@ -1,0 +1,680 @@
+{
+    "version": "0.4",
+    "title": "Agents List",
+    "type": "page",
+    "metadata": {
+        "template_type": "single-page",
+        "include_in_zip": "1",
+        "elementor_pro_required": null,
+        "wp_page_template": "elementor_header_footer"
+    },
+    "content": [
+        {
+            "id": "11ea2644",
+            "settings": {
+                "structure": "30",
+                "padding": {
+                    "unit": "px",
+                    "top": "100",
+                    "right": "0",
+                    "bottom": "100",
+                    "left": "0",
+                    "isLinked": false
+                },
+                "padding_tablet": {
+                    "unit": "px",
+                    "top": "60",
+                    "right": "20",
+                    "bottom": "60",
+                    "left": "20",
+                    "isLinked": false
+                },
+                "padding_mobile": {
+                    "unit": "px",
+                    "top": "40",
+                    "right": "20",
+                    "bottom": "40",
+                    "left": "20",
+                    "isLinked": false
+                }
+            },
+            "elements": [
+                {
+                    "id": "78c362ca",
+                    "settings": {
+                        "_column_size": 33,
+                        "_inline_size": null,
+                        "padding": {
+                            "unit": "px",
+                            "top": "0",
+                            "right": "100",
+                            "bottom": "0",
+                            "left": "0",
+                            "isLinked": false
+                        },
+                        "padding_tablet": {
+                            "unit": "px",
+                            "top": "0",
+                            "right": "40",
+                            "bottom": "0",
+                            "left": "0",
+                            "isLinked": false
+                        },
+                        "padding_mobile": {
+                            "unit": "px",
+                            "top": "0",
+                            "right": "0",
+                            "bottom": "20",
+                            "left": "0",
+                            "isLinked": false
+                        }
+                    },
+                    "elements": [
+                        {
+                            "id": "511e6a0a",
+                            "settings": {
+                                "title": "Real Estate Agents",
+                                "_margin": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": true
+                                },
+                                "_animation": "fadeInLeft",
+                                "_margin_tablet": {
+                                    "unit": "px",
+                                    "top": "20",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": false
+                                },
+                                "_margin_mobile": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": true
+                                }
+                            },
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "heading",
+                            "elType": "widget"
+                        },
+                        {
+                            "id": "2976b450",
+                            "settings": {
+                                "editor": "<p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.\u00a0<\/p>",
+                                "_margin": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": true
+                                },
+                                "_padding": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": true
+                                },
+                                "_animation": "fadeInLeft",
+                                "_element_custom_width": {
+                                    "unit": "%",
+                                    "size": 50,
+                                    "sizes": []
+                                },
+                                "_element_custom_width_tablet": {
+                                    "unit": "%",
+                                    "size": "",
+                                    "sizes": []
+                                },
+                                "_element_custom_width_mobile": {
+                                    "unit": "%",
+                                    "size": "",
+                                    "sizes": []
+                                },
+                                "_element_width_tablet": "inherit"
+                            },
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "text-editor",
+                            "elType": "widget"
+                        },
+                        {
+                            "id": "239437e5",
+                            "settings": {
+                                "title": "Recent Listings",
+                                "_margin": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": true
+                                },
+                                "_animation": "fadeInLeft",
+                                "_margin_tablet": {
+                                    "unit": "px",
+                                    "top": "20",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": false
+                                },
+                                "_margin_mobile": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": true
+                                },
+                                "header_size": "h6"
+                            },
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "heading",
+                            "elType": "widget"
+                        },
+                        {
+                            "id": "56087790",
+                            "settings": {
+                                "image": {
+                                    "url": "https:\/\/demo.eightheme.com\/estatic\/wp-content\/uploads\/sites\/7\/2022\/04\/38.jpg",
+                                    "id": 1139,
+                                    "alt": "",
+                                    "source": "library"
+                                },
+                                "title_text": "Cube House",
+                                "description_text": "Paradise Road 70, London",
+                                "link": {
+                                    "url": "#",
+                                    "is_external": "",
+                                    "nofollow": "",
+                                    "custom_attributes": ""
+                                },
+                                "title_size": "h5",
+                                "image_space": {
+                                    "unit": "px",
+                                    "size": 0,
+                                    "sizes": []
+                                },
+                                "image_size": {
+                                    "unit": "%",
+                                    "size": 100,
+                                    "sizes": []
+                                },
+                                "text_align": "left",
+                                "title_bottom_space": {
+                                    "unit": "px",
+                                    "size": 5,
+                                    "sizes": []
+                                },
+                                "_animation": "fadeInLeft"
+                            },
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "image-box",
+                            "elType": "widget"
+                        },
+                        {
+                            "id": "4d619a77",
+                            "settings": {
+                                "image": {
+                                    "url": "https:\/\/demo.eightheme.com\/estatic\/wp-content\/uploads\/sites\/7\/2022\/04\/39.jpg",
+                                    "id": 1141,
+                                    "alt": "",
+                                    "source": "library"
+                                },
+                                "title_text": "Metro Complex",
+                                "description_text": "Botanical Garden, Birmingham",
+                                "link": {
+                                    "url": "#",
+                                    "is_external": "",
+                                    "nofollow": "",
+                                    "custom_attributes": ""
+                                },
+                                "title_size": "h5",
+                                "image_space": {
+                                    "unit": "px",
+                                    "size": 0,
+                                    "sizes": []
+                                },
+                                "image_size": {
+                                    "unit": "%",
+                                    "size": 100,
+                                    "sizes": []
+                                },
+                                "text_align": "left",
+                                "title_bottom_space": {
+                                    "unit": "px",
+                                    "size": 5,
+                                    "sizes": []
+                                },
+                                "_animation": "fadeInLeft"
+                            },
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "image-box",
+                            "elType": "widget"
+                        }
+                    ],
+                    "isInner": false,
+                    "elType": "column"
+                },
+                {
+                    "id": "24596a02",
+                    "settings": {
+                        "_column_size": 33,
+                        "_inline_size": null,
+                        "padding": {
+                            "unit": "px",
+                            "top": "0",
+                            "right": "15",
+                            "bottom": "0",
+                            "left": "0",
+                            "isLinked": false
+                        },
+                        "space_between_widgets": 30,
+                        "space_between_widgets_mobile": 20,
+                        "padding_mobile": {
+                            "unit": "px",
+                            "top": "0",
+                            "right": "0",
+                            "bottom": "0",
+                            "left": "0",
+                            "isLinked": true
+                        }
+                    },
+                    "elements": [
+                        {
+                            "id": "44787c48",
+                            "settings": {
+                                "ekit_team_image": {
+                                    "url": "https:\/\/demo.eightheme.com\/estatic\/wp-content\/uploads\/sites\/7\/2022\/04\/54.jpg",
+                                    "id": 1222,
+                                    "alt": "",
+                                    "source": "library"
+                                },
+                                "ekit_team_thumbnail_size": "full",
+                                "ekit_team_name": "John Doe",
+                                "ekit_team_position": "CEO",
+                                "ekit_team_short_description": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor.",
+                                "ekit_team_social_icons": [
+                                    {
+                                        "ekit_team_label": "Facebook",
+                                        "_id": "94f5de1",
+                                        "__globals__": {
+                                            "ekit_team_socialmedia_icon_bg_color": "globals\/colors?id=primary",
+                                            "ekit_team_socialmedia_icon_hover_bg_color": "globals\/colors?id=primary"
+                                        }
+                                    },
+                                    {
+                                        "ekit_team_label": "Twitter",
+                                        "ekit_team_icons": {
+                                            "value": "icon icon-twitter",
+                                            "library": "ekiticons"
+                                        },
+                                        "ekit_team_socialmedia_icon_hover_bg_color": "#1da1f2",
+                                        "_id": "68e8823",
+                                        "ekit_team_socialmedia_icon_bg_color": "#1DA1F2"
+                                    }
+                                ],
+                                "ekit_team_chose_popup": "",
+                                "ekit_team_description": "A small river named Duden flows by their place and supplies it with the necessary",
+                                "ekit_team_phone": "+1 (859) 254-6589",
+                                "ekit_team_email": "info@example.com",
+                                "ekit_socialmedai_list_border_radius": {
+                                    "unit": "%",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": true
+                                },
+                                "__globals__": {
+                                    "ekit_team_background_content_normal_color": "globals\/colors?id=eee846c",
+                                    "ekit_team_background_content_hover_color": "globals\/colors?id=primary",
+                                    "ekit_team_name_typography_typography": "globals\/typography?id=49ea2e1",
+                                    "ekit_team_position_typography_typography": "globals\/typography?id=accent",
+                                    "ekit_team_name_color": "globals\/colors?id=primary",
+                                    "ekit_team_name_hover_color": "globals\/colors?id=accent"
+                                },
+                                "_animation": "fadeInUp",
+                                "ekit_team_show_short_description": "yes",
+                                "ekit_team_background_content_normal_background": "classic",
+                                "ekit_team_content_box_shadow_box_shadow_type": "yes",
+                                "ekit_team_content_box_shadow_box_shadow": {
+                                    "horizontal": 0,
+                                    "vertical": 0,
+                                    "blur": 0,
+                                    "spread": 0,
+                                    "color": "rgba(0,0,0,0.5)"
+                                },
+                                "ekit_team_content_padding": {
+                                    "unit": "px",
+                                    "top": "40",
+                                    "right": "40",
+                                    "bottom": "40",
+                                    "left": "40",
+                                    "isLinked": true
+                                },
+                                "ekit_team_image_radius": {
+                                    "unit": "%",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": true
+                                }
+                            },
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "elementskit-team",
+                            "elType": "widget"
+                        },
+                        {
+                            "id": "3f8a239b",
+                            "settings": {
+                                "ekit_team_image": {
+                                    "url": "https:\/\/demo.eightheme.com\/estatic\/wp-content\/uploads\/sites\/7\/2022\/04\/33.jpg",
+                                    "id": 1085,
+                                    "alt": "",
+                                    "source": "library"
+                                },
+                                "ekit_team_thumbnail_size": "full",
+                                "ekit_team_name": "Mark Lewis",
+                                "ekit_team_position": "CEO",
+                                "ekit_team_short_description": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor.",
+                                "ekit_team_social_icons": [
+                                    {
+                                        "ekit_team_label": "Facebook",
+                                        "_id": "94f5de1",
+                                        "__globals__": {
+                                            "ekit_team_socialmedia_icon_bg_color": "globals\/colors?id=primary",
+                                            "ekit_team_socialmedia_icon_hover_bg_color": "globals\/colors?id=primary"
+                                        }
+                                    },
+                                    {
+                                        "ekit_team_label": "Twitter",
+                                        "ekit_team_icons": {
+                                            "value": "icon icon-twitter",
+                                            "library": "ekiticons"
+                                        },
+                                        "ekit_team_socialmedia_icon_hover_bg_color": "#1da1f2",
+                                        "_id": "68e8823",
+                                        "ekit_team_socialmedia_icon_bg_color": "#1DA1F2"
+                                    }
+                                ],
+                                "ekit_team_chose_popup": "",
+                                "ekit_team_description": "A small river named Duden flows by their place and supplies it with the necessary",
+                                "ekit_team_phone": "+1 (859) 254-6589",
+                                "ekit_team_email": "info@example.com",
+                                "ekit_socialmedai_list_border_radius": {
+                                    "unit": "%",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": true
+                                },
+                                "__globals__": {
+                                    "ekit_team_background_content_normal_color": "globals\/colors?id=eee846c",
+                                    "ekit_team_background_content_hover_color": "globals\/colors?id=primary",
+                                    "ekit_team_name_typography_typography": "globals\/typography?id=49ea2e1",
+                                    "ekit_team_position_typography_typography": "globals\/typography?id=accent",
+                                    "ekit_team_name_color": "globals\/colors?id=primary",
+                                    "ekit_team_name_hover_color": "globals\/colors?id=accent"
+                                },
+                                "_animation": "fadeInUp",
+                                "ekit_team_show_short_description": "yes",
+                                "ekit_team_background_content_normal_background": "classic",
+                                "ekit_team_content_box_shadow_box_shadow_type": "yes",
+                                "ekit_team_content_box_shadow_box_shadow": {
+                                    "horizontal": 0,
+                                    "vertical": 0,
+                                    "blur": 0,
+                                    "spread": 0,
+                                    "color": "rgba(0,0,0,0.5)"
+                                },
+                                "ekit_team_content_padding": {
+                                    "unit": "px",
+                                    "top": "40",
+                                    "right": "40",
+                                    "bottom": "40",
+                                    "left": "40",
+                                    "isLinked": true
+                                },
+                                "ekit_team_image_radius": {
+                                    "unit": "%",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": true
+                                }
+                            },
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "elementskit-team",
+                            "elType": "widget"
+                        }
+                    ],
+                    "isInner": false,
+                    "elType": "column"
+                },
+                {
+                    "id": "2245cff1",
+                    "settings": {
+                        "_column_size": 33,
+                        "_inline_size": null,
+                        "padding": {
+                            "unit": "px",
+                            "top": "0",
+                            "right": "0",
+                            "bottom": "0",
+                            "left": "15",
+                            "isLinked": false
+                        },
+                        "space_between_widgets": 30,
+                        "padding_mobile": {
+                            "unit": "px",
+                            "top": "20",
+                            "right": "0",
+                            "bottom": "0",
+                            "left": "0",
+                            "isLinked": false
+                        },
+                        "space_between_widgets_mobile": 20
+                    },
+                    "elements": [
+                        {
+                            "id": "7ccee1a4",
+                            "settings": {
+                                "ekit_team_image": {
+                                    "url": "https:\/\/demo.eightheme.com\/estatic\/wp-content\/uploads\/sites\/7\/2022\/04\/33.jpg",
+                                    "id": 1085,
+                                    "alt": "",
+                                    "source": "library"
+                                },
+                                "ekit_team_thumbnail_size": "full",
+                                "ekit_team_name": "Mark Lewis",
+                                "ekit_team_position": "CEO",
+                                "ekit_team_short_description": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor.",
+                                "ekit_team_social_icons": [
+                                    {
+                                        "ekit_team_label": "Facebook",
+                                        "_id": "94f5de1",
+                                        "__globals__": {
+                                            "ekit_team_socialmedia_icon_bg_color": "globals\/colors?id=primary",
+                                            "ekit_team_socialmedia_icon_hover_bg_color": "globals\/colors?id=primary"
+                                        }
+                                    },
+                                    {
+                                        "ekit_team_label": "Twitter",
+                                        "ekit_team_icons": {
+                                            "value": "icon icon-twitter",
+                                            "library": "ekiticons"
+                                        },
+                                        "ekit_team_socialmedia_icon_hover_bg_color": "#1da1f2",
+                                        "_id": "68e8823",
+                                        "ekit_team_socialmedia_icon_bg_color": "#1DA1F2"
+                                    }
+                                ],
+                                "ekit_team_chose_popup": "",
+                                "ekit_team_description": "A small river named Duden flows by their place and supplies it with the necessary",
+                                "ekit_team_phone": "+1 (859) 254-6589",
+                                "ekit_team_email": "info@example.com",
+                                "ekit_socialmedai_list_border_radius": {
+                                    "unit": "%",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": true
+                                },
+                                "__globals__": {
+                                    "ekit_team_background_content_normal_color": "globals\/colors?id=eee846c",
+                                    "ekit_team_background_content_hover_color": "globals\/colors?id=primary",
+                                    "ekit_team_name_typography_typography": "globals\/typography?id=49ea2e1",
+                                    "ekit_team_position_typography_typography": "globals\/typography?id=accent",
+                                    "ekit_team_name_color": "globals\/colors?id=primary",
+                                    "ekit_team_name_hover_color": "globals\/colors?id=accent"
+                                },
+                                "_animation": "fadeInUp",
+                                "ekit_team_show_short_description": "yes",
+                                "ekit_team_background_content_normal_background": "classic",
+                                "ekit_team_content_box_shadow_box_shadow_type": "yes",
+                                "ekit_team_content_box_shadow_box_shadow": {
+                                    "horizontal": 0,
+                                    "vertical": 0,
+                                    "blur": 0,
+                                    "spread": 0,
+                                    "color": "rgba(0,0,0,0.5)"
+                                },
+                                "ekit_team_content_padding": {
+                                    "unit": "px",
+                                    "top": "40",
+                                    "right": "40",
+                                    "bottom": "40",
+                                    "left": "40",
+                                    "isLinked": true
+                                },
+                                "ekit_team_image_radius": {
+                                    "unit": "%",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": true
+                                }
+                            },
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "elementskit-team",
+                            "elType": "widget"
+                        },
+                        {
+                            "id": "1db3793a",
+                            "settings": {
+                                "ekit_team_image": {
+                                    "url": "https:\/\/demo.eightheme.com\/estatic\/wp-content\/uploads\/sites\/7\/2022\/04\/54.jpg",
+                                    "id": 1222,
+                                    "alt": "",
+                                    "source": "library"
+                                },
+                                "ekit_team_thumbnail_size": "full",
+                                "ekit_team_name": "John Doe",
+                                "ekit_team_position": "CEO",
+                                "ekit_team_short_description": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor.",
+                                "ekit_team_social_icons": [
+                                    {
+                                        "ekit_team_label": "Facebook",
+                                        "_id": "94f5de1",
+                                        "__globals__": {
+                                            "ekit_team_socialmedia_icon_bg_color": "globals\/colors?id=primary",
+                                            "ekit_team_socialmedia_icon_hover_bg_color": "globals\/colors?id=primary"
+                                        }
+                                    },
+                                    {
+                                        "ekit_team_label": "Twitter",
+                                        "ekit_team_icons": {
+                                            "value": "icon icon-twitter",
+                                            "library": "ekiticons"
+                                        },
+                                        "ekit_team_socialmedia_icon_hover_bg_color": "#1da1f2",
+                                        "_id": "68e8823",
+                                        "ekit_team_socialmedia_icon_bg_color": "#1DA1F2"
+                                    }
+                                ],
+                                "ekit_team_chose_popup": "",
+                                "ekit_team_description": "A small river named Duden flows by their place and supplies it with the necessary",
+                                "ekit_team_phone": "+1 (859) 254-6589",
+                                "ekit_team_email": "info@example.com",
+                                "ekit_socialmedai_list_border_radius": {
+                                    "unit": "%",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": true
+                                },
+                                "__globals__": {
+                                    "ekit_team_background_content_normal_color": "globals\/colors?id=eee846c",
+                                    "ekit_team_background_content_hover_color": "globals\/colors?id=primary",
+                                    "ekit_team_name_typography_typography": "globals\/typography?id=49ea2e1",
+                                    "ekit_team_position_typography_typography": "globals\/typography?id=accent",
+                                    "ekit_team_name_color": "globals\/colors?id=primary",
+                                    "ekit_team_name_hover_color": "globals\/colors?id=accent"
+                                },
+                                "_animation": "fadeInUp",
+                                "ekit_team_show_short_description": "yes",
+                                "ekit_team_background_content_normal_background": "classic",
+                                "ekit_team_content_box_shadow_box_shadow_type": "yes",
+                                "ekit_team_content_box_shadow_box_shadow": {
+                                    "horizontal": 0,
+                                    "vertical": 0,
+                                    "blur": 0,
+                                    "spread": 0,
+                                    "color": "rgba(0,0,0,0.5)"
+                                },
+                                "ekit_team_content_padding": {
+                                    "unit": "px",
+                                    "top": "40",
+                                    "right": "40",
+                                    "bottom": "40",
+                                    "left": "40",
+                                    "isLinked": true
+                                },
+                                "ekit_team_image_radius": {
+                                    "unit": "%",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": true
+                                }
+                            },
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "elementskit-team",
+                            "elType": "widget"
+                        }
+                    ],
+                    "isInner": false,
+                    "elType": "column"
+                }
+            ],
+            "isInner": false,
+            "elType": "section"
+        }
+    ]
+}
